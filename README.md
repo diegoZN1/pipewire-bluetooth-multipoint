@@ -4,6 +4,8 @@
 
 Fix "sticky" or unresponsive **Bluetooth multipoint switching** on Linux (**PipeWire + WirePlumber ≥ 0.5 + BlueZ**), tested on Fedora Workstation with **Huawei FreeBuds Pro 3** (and applicable to any non-preemptive multipoint earbuds/headphones such as Sony, Bose, Soundcore, Jabra, etc.).
 
+![Fedora Linux Bluetooth Multipoint: Before vs. After](assets/fedora-bluetooth-multipoint.jpg)
+
 ## Why Linux Feels "Stuck" Compared to Windows
 
 Bluetooth multipoint arbitration happens inside your headphones' firmware, not in a universal Bluetooth SIG standard. Strict multipoint headphones (like Huawei FreeBuds Pro 3) enforce two rules:

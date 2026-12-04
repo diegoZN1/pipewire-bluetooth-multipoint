@@ -4,6 +4,8 @@
 
 Solución para el cambio **multipunto Bluetooth lento o "trabado"** en Linux (**PipeWire + WirePlumber ≥ 0.5 + BlueZ**), probado en Fedora Workstation con **Huawei FreeBuds Pro 3** (y aplicable a otros audífonos con multipunto estricto como Sony, Bose, Soundcore, Jabra, etc.).
 
+![Multipunto Bluetooth en Fedora Linux: Antes vs. Después](assets/fedora-bluetooth-multipoint.jpg)
+
 ## Por qué en Linux se siente rígido comparado con Windows
 
 El arbitraje multipunto ocurre dentro del firmware de los audífonos. Modelos estrictos como los **Huawei FreeBuds Pro 3** aplican dos reglas:
